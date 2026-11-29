@@ -4,13 +4,13 @@
 
 ## Problem Statement
 
-As countries' economies grow, their CO2 emissions usually grow too. Some countries, however, managed to grow their economy while cutting CO2 ("decoupling"). This project finds which countries decoupled between 2000 and 2022 and what they have in common.
+As countries economies grow, their CO2 emissions usually grow too. Some countries, however, managed to grow their economy while cutting CO2 which is a term refrred to as (decoupling). This project finds which countries decoupled between 2000 and 2022 and what they have in common.
 
 ## Executive Summary
 
 We explored a CO2 emissions dataset of 43,746 rows and 80 columns (1850–2023). We cleaned it by keeping only country rows, keeping only 2000–2022 (older years are mostly empty and GDP stops at 2022), and keeping the 11 columns our question needs. Blank coal, gas and cement values were imputed with 0 after proving with code that they mean the country did not use that fuel. 35 countries with no GDP were dropped, leaving 163 countries with no missing values.
 
-We compared each country in 2000 and 2022. Only **39 of 163 countries (24%)** grew their GDP while cutting CO2. Overall, GDP grew about **118%** while CO2 grew about **47%**, and GDP growth and CO2 growth have a **moderate link (Spearman 0.67)**. Decoupled countries **cut their coal share by a median of 7.2 points** (others: no change), and in 2000 they were already **about 5 times richer** and **7 times bigger polluters per person**.
+We compared each country in 2000 and 2022. Only 39 of 163 countries (24%) grew their GDP while cutting CO2. Overall, GDP grew about 118% while CO2 grew about 47%, and GDP growth and CO2 growth have a moderate link (Spearman 0.67). Decoupled countries cut their coal share by a median of 7.2 points (others: no change), and in 2000 they were already about 5 times richer and 7 times bigger polluters per person.
 
 Decoupling is possible but still rare. It is linked to moving away from coal, and it mostly happened in rich, high-emitting countries.
 
@@ -29,9 +29,9 @@ Decoupling is possible but still rare. It is linked to moving away from coal, an
 
 ## Data
 
-The dataset was provided by the **DSB4 bootcamp at General Assembly (GA) Bahrain**. It is based on the CO2 and Greenhouse Gas Emissions dataset by Our World in Data.
+The dataset was provided by the DSB4 bootcamp at General Assembly (GA) Bahrain. It is based on the CO2 and Greenhouse Gas Emissions dataset by Our World in Data.
 
-GDP is in **2011 international dollars** (adjusted for inflation and price differences). The Dataset Guide notes that changes to this edition of the data are undocumented.
+GDP is in 2011 international dollars (adjusted for inflation and price differences). 
 
 ### Data Dictionary (`co2_clean.csv`)
 
@@ -70,11 +70,11 @@ GDP is in **2011 international dollars** (adjusted for inflation and price diffe
 ## Limitations and Further Research
 
 - 35 countries with no GDP were dropped, so results lean towards larger countries.
-- Blank coal, gas and cement values were imputed with 0. We proved the other fuels add up to total CO2, but this is still an assumption.
+- Blank coal, gas and cement values were imputed with 0. We proved the other fuels add up to total CO2, **but this is still an assumption**.
 - We only compared 2000 and 2022, so an unusual start or end year could affect a country's result.
-- Every country counts equally in "39 of 163", whatever its size.
-- Some countries may have cut CO2 because of economic problems or conflict (e.g. Ukraine), not cleaner energy.
-- CO2 is counted where goods are made, so countries could "cut" CO2 by importing goods.
+- Every country counts equally in (39 of 163), whatever its size.
+- Some countries may have cut CO2 because of economic problems or conflict (like Ukraine), not cleaner energy.
+- CO2 is counted where goods are made, so countries could cut CO2 by importing goods.
 - Results show links, not proof of cause.
 - **Further research:** check consumption-based CO2, find out what replaced coal, and follow yearly trends instead of only 2000 vs 2022.
 
